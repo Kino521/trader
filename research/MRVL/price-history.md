@@ -1,0 +1,55 @@
+# MRVL 价格与事件历史表
+
+<!-- latest -->
+
+**2026-12-09 16:00 EST（美东）收盘 153.88 美元**，前收 146.79 美元，变动 +7.09 美元（+4.83%）。
+
+<!-- /latest -->
+
+![MRVL 最近最多 30 个交易日的常规收盘价折线图，精确价格见本页逐日收盘表。](closing-trend.svg)
+
+## 事件与影响
+
+行情时间为美东时间，价格单位为美元/股。每行的涨跌幅都将所列时点的价格与前一交易日收盘价相比。[收录规则](README.md)
+
+| 行情时间（美东） | 股价（USD） | 价格类型 | 行情来源 | 前收（USD） | 涨跌幅 | 事件 | 影响 | 中文文章 | 事件标识 |
+|---|---:|---|---|---:|---:|---|---|---|---|
+| 2026-12-09 16:00 EST | 153.88 | 常规收盘 | [Stock Analysis][sa] · [MarketScreener][ms] | 146.79 | +4.83% | 建档时最近一个完整交易日 | 为后续行情提供可复核的比较起点 | [初始收盘基准](articles/2026-12-09-baseline.md) | `baseline-2026-12-09` |
+| 2026-12-08 16:00 EST | 146.79 | 公告当日常规收盘 | [Stock Analysis][sa] · [MarketScreener][ms] | 146.71 | +0.05% | 800G 和 1.6T 有源电缆开始送样 | 进入客户验证阶段，收入贡献仍取决于订单与交付 | [有源电缆送样](articles/2026-12-08-aec-sampling.md) | `2026-12-08-aec-sampling` |
+| 2026-12-07 09:30 EST | 143.65 | 常规开盘（日线开盘价） | [Stock Analysis][sa] · [ChartExchange][ce] | 151.91 | −5.44% | 开盘触发，盘中最低 138.97（−8.52%） | 尾盘收复部分跌幅，收盘仍跌 3.42% | [12 月 7 日盘中下跌](articles/2026-12-07-drawdown.md) | `drawdown-2026-12-07` |
+| 2026-12-04 16:00 EST | 151.91 | 常规收盘 | [Stock Analysis][sa] · [ChartExchange][ce] | 161.45 | −5.91% | 盘中最低 147.83（−8.44%），收盘仍跌逾 5% | 股价与大盘同跌，公司层面的原因待证 | [12 月 4 日下跌](articles/2026-12-04-drawdown.md) | `drawdown-2026-12-04` |
+
+## 逐日收盘
+
+收盘口径为常规交易时段，休市日跳过。11 月 27 日为提前收市日。初始走势图回溯 20 个交易日，事件分析从 12 月 4 日起选录。[纳斯达克交易日历](https://www.nasdaq.com/market-activity/stock-market-holiday-schedule)
+
+<!-- daily-closes -->
+
+| 行情时间（美东） | 收盘价（USD） | 前收（USD） | 涨跌幅 | 行情来源 |
+|---|---:|---:|---:|---|
+| 2026-12-09 16:00 EST | 153.88 | 146.79 | +4.83% | [Stock Analysis][sa] · [MarketScreener][ms] |
+| 2026-12-08 16:00 EST | 146.79 | 146.71 | +0.05% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-12-07 16:00 EST | 146.71 | 151.91 | -3.42% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-12-04 16:00 EST | 151.91 | 161.45 | -5.91% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-12-03 16:00 EST | 161.45 | 153.92 | +4.89% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-12-02 16:00 EST | 153.92 | 153.67 | +0.16% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-12-01 16:00 EST | 153.67 | 144.93 | +6.03% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-11-30 16:00 EST | 144.93 | 140.54 | +3.12% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-11-27 13:00 EST | 140.54 | 130.93 | +7.34% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-11-25 16:00 EST | 130.93 | 131.57 | -0.49% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-11-24 16:00 EST | 131.57 | 144.74 | -9.10% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-11-23 16:00 EST | 144.74 | 122.28 | +18.37% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-11-20 16:00 EST | 122.28 | 138.47 | -11.69% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-11-19 16:00 EST | 138.47 | 145.54 | -4.86% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-11-18 16:00 EST | 145.54 | 148.74 | -2.15% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-11-17 16:00 EST | 148.74 | 145.36 | +2.33% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-11-16 16:00 EST | 145.36 | 156.76 | -7.27% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-11-13 16:00 EST | 156.76 | 164.45 | -4.68% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-11-12 16:00 EST | 164.45 | 168.80 | -2.58% | [Stock Analysis][sa] · [ChartExchange][ce] |
+| 2026-11-11 16:00 EST | 168.80 | 154.39 | +9.33% | [Stock Analysis][sa] · [ChartExchange][ce] |
+
+<!-- /daily-closes -->
+
+[sa]: https://stockanalysis.com/stocks/mrvl/history/
+[ce]: https://chartexchange.com/symbol/nasdaq-mrvl/historical/
+[ms]: https://www.marketscreener.com/quote/stock/MARVELL-TECHNOLOGY-GROUP--4934/quotes/
