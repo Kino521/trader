@@ -1,4 +1,4 @@
-"""Refresh the close chart and latest quote from the daily table in price-history.md."""
+"""Refresh the close chart, latest quote and first closing-price level hits."""
 
 import re
 from dataclasses import dataclass
@@ -6,6 +6,10 @@ from datetime import date
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 from tempfile import NamedTemporaryFile
+
+
+LEVEL_TRACKING_START = date(2026, 12, 10)
+CLOSE_LEVELS = (Decimal("145.00"), Decimal("130.00"))
 
 
 @dataclass(frozen=True)
@@ -110,21 +114,43 @@ def save_if_changed(path, data):
         temp.unlink(missing_ok=True)
 
 
+def render_levels(quotes, newline):
+    # read_quotes returns one closing observation per trading date, oldest first.
+    eligible = [q for q in quotes if q.day >= LEVEL_TRACKING_START]
+    rows = [
+        "| 观察价（USD） | 状态 | 首次达标收盘（美东） | 收盘价（USD） | 中文分析 |",
+        "|---:|---|---|---:|---|",
+    ]
+    for level in CLOSE_LEVELS:
+        first = next((q for q in eligible if q.close <= level), None)
+        if first is None:
+            rows.append(f"| {level:.2f} | 待首次触发 | — | — | — |")
+        else:
+            link = f"[首次触发分析](articles/{first.day}-close-levels.md)"
+            rows.append(f"| {level:.2f} | 已触发 | {first.timestamp} | {first.close:.2f} | {link} |")
+    return newline.join(rows)
+
+
 def refresh(folder):
     history = folder / "price-history.md"
     document = history.read_bytes().decode("utf-8")
     data_start, data_end = block(document, "daily-closes")
-    start, end = block(document, "latest")
-    if not (end < data_start or data_end < start):
-        raise ValueError("行情摘要与每日收盘表的标记不能重叠")
+    latest_block = block(document, "latest")
+    levels_block = block(document, "levels")
+    spans = sorted([latest_block, levels_block, (data_start, data_end)])
+    if any(left[1] >= right[0] for left, right in zip(spans, spans[1:])):
+        raise ValueError("行情摘要、观察档位和逐日收盘表的标记不能重叠")
     quotes = read_quotes(document[data_start:data_end])
     last = quotes[-1]
     summary = (
         f"**{last.timestamp}（美东）收盘 {last.close:.2f} 美元**，"
         f"前收 {last.previous:.2f} 美元，变动 {last.close - last.previous:+.2f} 美元（{last.percent:+.2f}%）。"
     )
-    newline = "\r\n" if document[end - 2:end] == "\r\n" else "\n"
-    updated = document[:start] + newline * 2 + summary + newline * 2 + document[end:]
+    newline = "\r\n" if "\r\n" in document else "\n"
+    updated = document
+    sections = [(latest_block, summary), (levels_block, render_levels(quotes, newline))]
+    for (start, end), content in sorted(sections, reverse=True):
+        updated = updated[:start] + newline * 2 + content + newline * 2 + updated[end:]
     save_if_changed(folder / "closing-trend.svg", render_svg(quotes).encode("utf-8"))
     save_if_changed(history, updated.encode("utf-8"))
 
