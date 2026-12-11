@@ -2,7 +2,7 @@
 
 <!-- latest -->
 
-**2026-12-09 16:00 EST（美东）收盘 153.88 美元**，前收 146.79 美元，变动 +7.09 美元（+4.83%）。
+**2026-12-10 16:00 EST（美东）收盘 145.17 美元**，前收 153.88 美元，变动 -8.71 美元（-5.66%）。
 
 <!-- /latest -->
 
@@ -14,6 +14,7 @@
 
 | 行情时间（美东） | 股价（USD） | 价格类型 | 行情来源 | 前收（USD） | 涨跌幅 | 事件 | 影响 | 中文文章 | 事件标识 |
 |---|---:|---|---|---:|---:|---|---|---|---|
+| 2026-12-10 15:54 EST | 146.05 | 常规盘中（该分钟最低价） | [Yahoo Finance 分钟行情][yf261210] | 153.88 | −5.09% | 尾盘跌破 5%，全日最低 145.00（−5.77%） | 收跌 5.66%，跌幅大于纳指，季度股息维持 0.06 美元 | [12 月 10 日尾盘下跌](articles/2026-12-10-drawdown.md) | `drawdown-2026-12-10` |
 | 2026-12-09 16:00 EST | 153.88 | 常规收盘 | [Stock Analysis][sa] · [MarketScreener][ms] | 146.79 | +4.83% | 建档时最近一个完整交易日 | 为后续行情提供可复核的比较起点 | [初始收盘基准](articles/2026-12-09-baseline.md) | `baseline-2026-12-09` |
 | 2026-12-08 16:00 EST | 146.79 | 公告当日常规收盘 | [Stock Analysis][sa] · [MarketScreener][ms] | 146.71 | +0.05% | 800G 和 1.6T 有源电缆开始送样 | 进入客户验证阶段，收入贡献仍取决于订单与交付 | [有源电缆送样](articles/2026-12-08-aec-sampling.md) | `2026-12-08-aec-sampling` |
 | 2026-12-07 09:30 EST | 143.65 | 常规开盘（日线开盘价） | [Stock Analysis][sa] · [ChartExchange][ce] | 151.91 | −5.44% | 开盘触发，盘中最低 138.97（−8.52%） | 尾盘收复部分跌幅，收盘仍跌 3.42% | [12 月 7 日盘中下跌](articles/2026-12-07-drawdown.md) | `drawdown-2026-12-07` |
@@ -27,6 +28,7 @@
 
 | 行情时间（美东） | 收盘价（USD） | 前收（USD） | 涨跌幅 | 行情来源 |
 |---|---:|---:|---:|---|
+| 2026-12-10 16:00 EST | 145.17 | 153.88 | -5.66% | [Stock Analysis][sa] · [MarketScreener][ms] |
 | 2026-12-09 16:00 EST | 153.88 | 146.79 | +4.83% | [Stock Analysis][sa] · [MarketScreener][ms] |
 | 2026-12-08 16:00 EST | 146.79 | 146.71 | +0.05% | [Stock Analysis][sa] · [ChartExchange][ce] |
 | 2026-12-07 16:00 EST | 146.71 | 151.91 | -3.42% | [Stock Analysis][sa] · [ChartExchange][ce] |
@@ -50,6 +52,7 @@
 
 <!-- /daily-closes -->
 
+[yf261210]: https://query1.finance.yahoo.com/v8/finance/chart/MRVL?period1=1796913000&period2=1796936400&interval=1m&includePrePost=false
 [sa]: https://stockanalysis.com/stocks/mrvl/history/
 [ce]: https://chartexchange.com/symbol/nasdaq-mrvl/historical/
 [ms]: https://www.marketscreener.com/quote/stock/MARVELL-TECHNOLOGY-GROUP--4934/quotes/
