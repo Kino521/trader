@@ -2,7 +2,7 @@
 
 <!-- latest -->
 
-**2026-12-15 16:00 EST（美东）收盘 149.16 美元**，前收 147.51 美元，变动 +1.65 美元（+1.12%）。
+**2026-12-16 16:00 EST（美东）收盘 159.15 美元**，前收 149.16 美元，变动 +9.99 美元（+6.70%）。
 
 <!-- /latest -->
 
@@ -38,6 +38,7 @@
 
 | 行情时间（美东） | 收盘价（USD） | 前收（USD） | 涨跌幅 | 行情来源 |
 |---|---:|---:|---:|---|
+| 2026-12-16 16:00 EST | 159.15 | 149.16 | +6.70% | [Stock Analysis][sa] · [Finabase](https://finabase.io/symbol/mrvl/history) |
 | 2026-12-15 16:00 EST | 149.16 | 147.51 | +1.12% | [Stock Analysis][sa] · [MarketScreener][ms] |
 | 2026-12-14 16:00 EST | 147.51 | 148.86 | -0.91% | [Stock Analysis][sa] · [MarketScreener][ms] |
 | 2026-12-11 16:00 EST | 148.86 | 145.17 | +2.54% | [Stock Analysis][sa] · [MarketScreener][ms] |
