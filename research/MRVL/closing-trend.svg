@@ -1,46 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 237" role="img" aria-labelledby="title desc">
-<title id="title">MRVL 最近 25 个交易日收盘价</title>
-<desc id="desc">2026-11-11 至 2026-12-16；最低 122.28、最高 168.80 美元。</desc>
+<title id="title">MRVL 最近 26 个交易日收盘价</title>
+<desc id="desc">2026-11-11 至 2026-12-17；最低 122.28、最高 176.69 美元。</desc>
 <rect width="640" height="237" rx="12" fill="#f8fafc"/>
 <g font-family="system-ui, sans-serif" fill="#1e293b">
-<text x="20" y="32" font-size="20" font-weight="700">MRVL 收盘价 · 最近 25 个交易日</text>
+<text x="20" y="32" font-size="20" font-weight="700">MRVL 收盘价 · 最近 26 个交易日</text>
 <text x="20" y="54" font-size="14" fill="#475569">美元 / 股</text>
-<text x="610" y="52" text-anchor="end" font-size="14">区间最低 122.28　最高 168.80</text>
+<text x="610" y="52" text-anchor="end" font-size="14">区间最低 122.28　最高 176.69</text>
 <line x1="64" x2="610" y1="69.00" y2="69.00" stroke="#cbd5e1"/>
-<text x="56" y="73.00" text-anchor="end" font-size="13">175.31</text>
+<text x="56" y="73.00" text-anchor="end" font-size="13">184.31</text>
 <line x1="64" x2="610" y1="109.67" y2="109.67" stroke="#cbd5e1"/>
-<text x="56" y="113.67" text-anchor="end" font-size="13">155.46</text>
+<text x="56" y="113.67" text-anchor="end" font-size="13">161.09</text>
 <line x1="64" x2="610" y1="150.33" y2="150.33" stroke="#cbd5e1"/>
-<text x="56" y="154.33" text-anchor="end" font-size="13">135.62</text>
+<text x="56" y="154.33" text-anchor="end" font-size="13">137.88</text>
 <line x1="64" x2="610" y1="191.00" y2="191.00" stroke="#cbd5e1"/>
-<text x="56" y="195.00" text-anchor="end" font-size="13">115.77</text>
-<polyline points="64.00,82.34 86.75,91.26 109.50,107.01 132.25,130.37 155.00,123.44 177.75,130.00 200.50,144.49 223.25,177.66 246.00,131.64 268.75,158.62 291.50,159.93 314.25,140.24 337.00,131.25 359.75,113.34 382.50,112.83 405.25,97.40 428.00,116.95 450.75,127.60 473.50,127.44 496.25,112.91 519.00,130.76 541.75,123.20 564.50,125.96 587.25,122.58 610.00,102.12" fill="none" stroke="#036d7a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="64.00" cy="82.34" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-11 · 168.80 美元</title></circle>
-<circle cx="86.75" cy="91.26" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-12 · 164.45 美元</title></circle>
-<circle cx="109.50" cy="107.01" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-13 · 156.76 美元</title></circle>
-<circle cx="132.25" cy="130.37" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-16 · 145.36 美元</title></circle>
-<circle cx="155.00" cy="123.44" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-17 · 148.74 美元</title></circle>
-<circle cx="177.75" cy="130.00" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-18 · 145.54 美元</title></circle>
-<circle cx="200.50" cy="144.49" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-19 · 138.47 美元</title></circle>
-<circle cx="223.25" cy="177.66" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-20 · 122.28 美元</title></circle>
-<circle cx="246.00" cy="131.64" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-23 · 144.74 美元</title></circle>
-<circle cx="268.75" cy="158.62" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-24 · 131.57 美元</title></circle>
-<circle cx="291.50" cy="159.93" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-25 · 130.93 美元</title></circle>
-<circle cx="314.25" cy="140.24" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-27 · 140.54 美元</title></circle>
-<circle cx="337.00" cy="131.25" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-30 · 144.93 美元</title></circle>
-<circle cx="359.75" cy="113.34" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-01 · 153.67 美元</title></circle>
-<circle cx="382.50" cy="112.83" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-02 · 153.92 美元</title></circle>
-<circle cx="405.25" cy="97.40" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-03 · 161.45 美元</title></circle>
-<circle cx="428.00" cy="116.95" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-04 · 151.91 美元</title></circle>
-<circle cx="450.75" cy="127.60" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-07 · 146.71 美元</title></circle>
-<circle cx="473.50" cy="127.44" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-08 · 146.79 美元</title></circle>
-<circle cx="496.25" cy="112.91" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-09 · 153.88 美元</title></circle>
-<circle cx="519.00" cy="130.76" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-10 · 145.17 美元</title></circle>
-<circle cx="541.75" cy="123.20" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-11 · 148.86 美元</title></circle>
-<circle cx="564.50" cy="125.96" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-14 · 147.51 美元</title></circle>
-<circle cx="587.25" cy="122.58" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-15 · 149.16 美元</title></circle>
-<circle cx="610.00" cy="102.12" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-16 · 159.15 美元</title></circle>
+<text x="56" y="195.00" text-anchor="end" font-size="13">114.66</text>
+<polyline points="64.00,96.17 85.84,103.79 107.68,117.26 129.52,137.23 151.36,131.31 173.20,136.91 195.04,149.30 216.88,177.66 238.72,138.31 260.56,161.38 282.40,162.50 304.24,145.67 326.08,137.98 347.92,122.67 369.76,122.23 391.60,109.04 413.44,125.75 435.28,134.86 457.12,134.72 478.96,122.30 500.80,137.56 522.64,131.09 544.48,133.46 566.32,130.57 588.16,113.07 610.00,82.34" fill="none" stroke="#036d7a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="64.00" cy="96.17" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-11 · 168.80 美元</title></circle>
+<circle cx="85.84" cy="103.79" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-12 · 164.45 美元</title></circle>
+<circle cx="107.68" cy="117.26" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-13 · 156.76 美元</title></circle>
+<circle cx="129.52" cy="137.23" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-16 · 145.36 美元</title></circle>
+<circle cx="151.36" cy="131.31" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-17 · 148.74 美元</title></circle>
+<circle cx="173.20" cy="136.91" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-18 · 145.54 美元</title></circle>
+<circle cx="195.04" cy="149.30" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-19 · 138.47 美元</title></circle>
+<circle cx="216.88" cy="177.66" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-20 · 122.28 美元</title></circle>
+<circle cx="238.72" cy="138.31" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-23 · 144.74 美元</title></circle>
+<circle cx="260.56" cy="161.38" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-24 · 131.57 美元</title></circle>
+<circle cx="282.40" cy="162.50" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-25 · 130.93 美元</title></circle>
+<circle cx="304.24" cy="145.67" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-27 · 140.54 美元</title></circle>
+<circle cx="326.08" cy="137.98" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-11-30 · 144.93 美元</title></circle>
+<circle cx="347.92" cy="122.67" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-01 · 153.67 美元</title></circle>
+<circle cx="369.76" cy="122.23" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-02 · 153.92 美元</title></circle>
+<circle cx="391.60" cy="109.04" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-03 · 161.45 美元</title></circle>
+<circle cx="413.44" cy="125.75" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-04 · 151.91 美元</title></circle>
+<circle cx="435.28" cy="134.86" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-07 · 146.71 美元</title></circle>
+<circle cx="457.12" cy="134.72" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-08 · 146.79 美元</title></circle>
+<circle cx="478.96" cy="122.30" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-09 · 153.88 美元</title></circle>
+<circle cx="500.80" cy="137.56" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-10 · 145.17 美元</title></circle>
+<circle cx="522.64" cy="131.09" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-11 · 148.86 美元</title></circle>
+<circle cx="544.48" cy="133.46" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-14 · 147.51 美元</title></circle>
+<circle cx="566.32" cy="130.57" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-15 · 149.16 美元</title></circle>
+<circle cx="588.16" cy="113.07" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-16 · 159.15 美元</title></circle>
+<circle cx="610.00" cy="82.34" r="3.7" fill="#036d7a" stroke="#fff"><title>2026-12-17 · 176.69 美元</title></circle>
 <text x="64.00" y="218" text-anchor="start" font-size="15">2026-11-11</text>
-<text x="610.00" y="218" text-anchor="end" font-size="15">2026-12-16</text>
+<text x="610.00" y="218" text-anchor="end" font-size="15">2026-12-17</text>
 </g>
 </svg>
