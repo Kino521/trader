@@ -2,7 +2,7 @@
 
 <!-- latest -->
 
-**2026-12-18 16:00 EST（美东）收盘 175.20 美元**，前收 176.69 美元，变动 -1.49 美元（-0.84%）。
+**2026-12-21 16:00 EST（美东）收盘 174.90 美元**，前收 175.20 美元，变动 -0.30 美元（-0.17%）。
 
 <!-- /latest -->
 
@@ -39,6 +39,7 @@
 
 | 行情时间（美东） | 收盘价（USD） | 前收（USD） | 涨跌幅 | 行情来源 |
 |---|---:|---:|---:|---|
+| 2026-12-21 16:00 EST | 174.90 | 175.20 | -0.17% | [Stock Analysis][sa] · [Investing.com](https://www.investing.com/equities/marvell-technology-group-ltd-historical-data) |
 | 2026-12-18 16:00 EST | 175.20 | 176.69 | -0.84% | [Stock Analysis][sa] · [FinanceCharts](https://www.financecharts.com/stocks/MRVL/summary/price) |
 | 2026-12-17 16:00 EST | 176.69 | 159.15 | +11.02% | [Stock Analysis][sa] · [MarketScreener][ms] |
 | 2026-12-16 16:00 EST | 159.15 | 149.16 | +6.70% | [Stock Analysis][sa] · [Finabase](https://finabase.io/symbol/mrvl/history) |
