@@ -27,6 +27,7 @@
 
 | 行情时间（美东） | 股价（USD） | 价格类型 | 行情来源 | 前收（USD） | 涨跌幅 | 事件 | 影响 | 中文文章 | 事件标识 |
 |---|---:|---|---|---:|---:|---|---|---|---|
+| 2026-12-22 16:00 EST | 161.53 | Lumentum 申报前常规收盘 | [Stock Analysis][sa] · [Investing.com](https://www.investing.com/equities/marvell-technology-group-ltd-historical-data) | 174.90 | -7.64% | 16:36 EST 申报确认双方 12 月 21 日收到 FTC 补件要求 | 额外等待期取决于补件进度，双方表决定于 2 月 9 日 | [并购审查与表决](articles/2026-12-22-lumentum-ftc.md) | `0001104659-26-140110` |
 | 2026-12-21 16:00 EST | 174.90 | 公告前常规收盘 | [Stock Analysis][sa] · [Investing.com](https://www.investing.com/equities/marvell-technology-group-ltd-historical-data) | 175.20 | -0.17% | 12 月 22 日公布 LS2 两项后量子算法认证 | 便于客户核验合规资格，新增订单尚待确认 | [认证范围与商业影响](articles/2026-12-22-ls2-nist.md) | `nist-cmvp-5588` |
 | 2026-12-17 16:00 EST | 176.69 | 申报前常规收盘 | [Stock Analysis][sa] · [MarketScreener][ms] | 159.15 | +11.02% | 16:22 EST 提交 S-4/A，双方拟于 2 月 9 日表决 | 双方预计 FTC 将要求补充资料，交割时间仍有变数 | [表决安排与监管进度](articles/2026-12-17-lumentum-s4a.md) | `0001104659-26-138474` |
 | 2026-12-09 16:00 EST | 153.88 | 常规收盘 | [Stock Analysis][sa] · [MarketScreener][ms] | 146.79 | +4.83% | 建档时最近一个完整交易日 | 为后续行情提供可复核的比较起点 | [初始收盘基准](articles/2026-12-09-baseline.md) | `baseline-2026-12-09` |
