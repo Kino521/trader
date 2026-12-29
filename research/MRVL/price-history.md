@@ -2,7 +2,7 @@
 
 <!-- latest -->
 
-**2026-12-28 16:00 EST（美东）收盘 161.91 美元**，前收 160.61 美元，变动 +1.30 美元（+0.81%）。
+**2026-12-29 16:00 EST（美东）收盘 159.62 美元**，前收 161.91 美元，变动 -2.29 美元（-1.41%）。
 
 <!-- /latest -->
 
@@ -41,6 +41,7 @@
 
 | 行情时间（美东） | 收盘价（USD） | 前收（USD） | 涨跌幅 | 行情来源 |
 |---|---:|---:|---:|---|
+| 2026-12-29 16:00 EST | 159.62 | 161.91 | -1.41% | [Stock Analysis][sa] · [Investing.com](https://www.investing.com/equities/marvell-technology-group-ltd-historical-data) |
 | 2026-12-28 16:00 EST | 161.91 | 160.61 | +0.81% | [Stock Analysis][sa] · [Investing.com](https://www.investing.com/equities/marvell-technology-group-ltd-historical-data) |
 | 2026-12-24 13:00 EST | 160.61 | 164.58 | -2.41% | [Stock Analysis][sa] · [Investing.com](https://www.investing.com/equities/marvell-technology-group-ltd-historical-data) |
 | 2026-12-23 16:00 EST | 164.58 | 161.53 | +1.89% | [Stock Analysis][sa] · [Investing.com](https://www.investing.com/equities/marvell-technology-group-ltd-historical-data) |
